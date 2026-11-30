@@ -12,7 +12,7 @@
 ### Things I've built
 
 <p>
-  <a href="https://github.com/PI-InesFuentes"><img src="./nudo-card.svg" width="32%" alt="Nudo: workshop bookings tied to their materials"></a>
+  <a href="https://github.com/PI-InesFuentes"><img src="./nudo-card-v2.svg" width="32%" alt="Nudo: workshop bookings tied to their materials"></a>
   <a href="https://github.com/lylyam/cuteBooth"><img src="./cutebooth-card.svg" width="32%" alt="cuteBooth: a photo booth in your browser"></a>
   <a href="https://github.com/lylyam/Cyber-Archive"><img src="./cyber-archive-card-v5.svg" width="32%" alt="Cyber-Archive: a recovered data shard from Night City"></a>
 </p>
