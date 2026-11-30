@@ -25,7 +25,7 @@ I build web apps end to end, from the database and the API to the interface peop
     <td width="50%" valign="middle">
       <b><a href="https://github.com/PI-InesFuentes">Nudo</a></b> is my Intermodular Project (DAW): a SaaS for small craft workshops where booking a seat also reserves the material it uses.
       <br><br>
-      I designed the whole identity in Figma, a single red thread that ties itself into a knot, and I'm now building it.
+      Right now I'm designing the data model and the REST API, and building every screen of the React client. Next comes the Node.js server, where a booking and its stock change together in a single PostgreSQL transaction, so the last seat or the last unit can never be booked twice.
       <br><br>
       <sub>React · Node.js · PostgreSQL</sub><br>
       <sub>🚧 Phase 5 of 8 · interface &amp; client</sub>
