@@ -44,7 +44,7 @@ I build web apps end to end, from the database and the API to the interface peop
       <br><sub>React · TypeScript · Vite</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lylyam/Cyber-Archive"><img src="./cyber-archive-card-v3.svg" width="100%" alt="Cyber-Archive: a recovered data shard from Night City"></a>
+      <a href="https://github.com/lylyam/Cyber-Archive"><img src="./cyber-archive-card-v4.svg" width="100%" alt="Cyber-Archive: a recovered data shard from Night City"></a>
       <br>
       💾 <b><a href="https://github.com/lylyam/Cyber-Archive">Cyber-Archive</a></b>: a cyberpunk web experience. Crack a data shard from Night City, decrypt its logs and read the gigs. <a href="https://cyber-archive.web.app">Live ↗</a>
       <br><sub>React · Vite · Tailwind · Firebase · Terraform</sub>
