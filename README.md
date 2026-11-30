@@ -15,19 +15,33 @@ I build web apps end to end, from the database and the API to the interface peop
 
 <br clear="right">
 
-### Featured projects
+### 🧵 What I'm building now
 
 <a href="https://github.com/PI-InesFuentes">
-  <img src="https://raw.githubusercontent.com/PI-InesFuentes/.github/main/profile/nudo-banner.svg" width="600" alt="Nudo: workshop bookings tied to their materials">
+  <img src="https://raw.githubusercontent.com/PI-InesFuentes/.github/main/profile/nudo-banner-v2.svg" width="100%" alt="Nudo: workshop bookings tied to their materials">
 </a>
 
-🧵 **[Nudo](https://github.com/PI-InesFuentes)** – my Intermodular Project (DAW, in progress): a SaaS for small craft workshops where booking a seat also reserves the material it uses. React · Laravel · PostgreSQL.
+**[Nudo](https://github.com/PI-InesFuentes)**, my Intermodular Project (DAW): a SaaS for small craft workshops where booking a seat also reserves the material it uses. I designed the whole identity in Figma, a single red thread that ties itself into a knot, and I'm now building it with React, Node.js and PostgreSQL.<br>
+<sub>🚧 Phase 4 of 8 · prototyping</sub>
 
-<a href="https://github.com/lylyam/cuteBooth">
-  <img src="./cutebooth-banner-v8.svg" width="600" alt="cuteBooth: a photo booth in your browser">
-</a>
+### 🎨 Side projects
 
-📸 **[cutebooth](https://github.com/lylyam/cuteBooth)** – a web photobooth: pick a layout, take or upload photos, decorate your strip and download it.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lylyam/cuteBooth"><img src="./cutebooth-card.svg" width="100%" alt="cuteBooth: a photo booth in your browser"></a>
+      <br>
+      📸 <b><a href="https://github.com/lylyam/cuteBooth">cuteBooth</a></b>: a web photobooth. Pick a layout, take or upload photos, decorate your strip and download it.
+      <br><sub>React · TypeScript · Vite</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lylyam/Cyber-Archive"><img src="./cyber-archive-card.svg" width="100%" alt="Cyber-Archive: a recovered data shard from Night City"></a>
+      <br>
+      💾 <b><a href="https://github.com/lylyam/Cyber-Archive">Cyber-Archive</a></b>: a cyberpunk web experience. Crack a data shard from Night City, decrypt its logs and read the gigs. <a href="https://cyber-archive.web.app">Live ↗</a>
+      <br><sub>React · Vite · Tailwind · Firebase · Terraform</sub>
+    </td>
+  </tr>
+</table>
 
 ### Communities I’m part of
 <a href="https://github.com/GDG-Alicante"><img src="https://github.com/GDG-Alicante.png?size=96" height="40" alt="GDG Alicante" title="GDG Alicante"></a>&nbsp;
