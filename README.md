@@ -17,12 +17,21 @@ I build web apps end to end, from the database and the API to the interface peop
 
 ### 🧵 What I'm building now
 
-<a href="https://github.com/PI-InesFuentes">
-  <img src="https://raw.githubusercontent.com/PI-InesFuentes/.github/main/profile/nudo-banner-v2.svg" width="100%" alt="Nudo: workshop bookings tied to their materials">
-</a>
-
-**[Nudo](https://github.com/PI-InesFuentes)**, my Intermodular Project (DAW): a SaaS for small craft workshops where booking a seat also reserves the material it uses. I designed the whole identity in Figma, a single red thread that ties itself into a knot, and I'm now building it with React, Node.js and PostgreSQL.<br>
-<sub>🚧 Phase 4 of 8 · prototyping</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PI-InesFuentes"><img src="./nudo-card.svg" width="100%" alt="Nudo: workshop bookings tied to their materials"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <b><a href="https://github.com/PI-InesFuentes">Nudo</a></b> is my Intermodular Project (DAW): a SaaS for small craft workshops where booking a seat also reserves the material it uses.
+      <br><br>
+      I designed the whole identity in Figma, a single red thread that ties itself into a knot, and I'm now building it.
+      <br><br>
+      <sub>React · Node.js · PostgreSQL</sub><br>
+      <sub>🚧 Phase 4 of 8 · prototyping</sub>
+    </td>
+  </tr>
+</table>
 
 ### 🎨 Side projects
 
