@@ -40,7 +40,7 @@ I build web apps end to end, from the database and the API to the interface peop
     <td width="50%" valign="top">
       <a href="https://github.com/lylyam/cuteBooth"><img src="./cutebooth-card.svg" width="100%" alt="cuteBooth: a photo booth in your browser"></a>
       <br>
-      📸 <b><a href="https://github.com/lylyam/cuteBooth">cuteBooth</a></b>: a web photobooth. Pick a layout, take or upload photos, decorate your strip and download it.
+      📸 <b><a href="https://github.com/lylyam/cuteBooth">cuteBooth</a></b>: a web photobooth. Pick a layout, take or upload photos, decorate your strip and download it. <a href="https://lylyam.github.io/cuteBooth/#/">Demo ↗</a>
       <br><sub>React · TypeScript · Vite</sub>
     </td>
     <td width="50%" valign="top">
